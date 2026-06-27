@@ -6,10 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="9f7e6aba-f0d4-412d-9e4f-bdd00438ebb7" name="Changes" comment="Back end">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/CytanBookStoreApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/CytanBookStoreApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/controller/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/controller/LoginController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/CytanBookStoreApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/CytanBookStoreApplication.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/controller/LoginController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/controller/LoginController.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -124,6 +120,7 @@
       <workItem from="1742049530741" duration="598000" />
       <workItem from="1742812895479" duration="49000" />
       <workItem from="1742813051986" duration="770000" />
+      <workItem from="1782548927452" duration="723000" />
     </task>
     <task id="LOCAL-00001" summary="Back end">
       <created>1659120525544</created>
@@ -132,7 +129,21 @@
       <option name="project" value="LOCAL" />
       <updated>1659120525544</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Back end">
+      <created>1782549118633</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1782549118633</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Back end">
+      <created>1782549198449</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1782549198449</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
