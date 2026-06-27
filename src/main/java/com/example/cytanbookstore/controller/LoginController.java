@@ -32,7 +32,7 @@ public class LoginController {
             return ResponseEntity.status(HttpStatus.CONFLICT).build();
         }
 
-        user.setRole(Role.USER);
+        user.setRole(Role.ADMIN);
         System.out.println("User : "+user);
         return new ResponseEntity<>(userService.register(user),HttpStatus.CREATED);
     }

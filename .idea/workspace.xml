@@ -4,101 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9f7e6aba-f0d4-412d-9e4f-bdd00438ebb7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/dao/GenreDao.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/entities/Genre.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/service/UserDetailServiceImpl.java" afterDir="false" />
+    <list default="true" id="9f7e6aba-f0d4-412d-9e4f-bdd00438ebb7" name="Changes" comment="Back end">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/CytanBookStoreApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/CytanBookStoreApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/cart/BookCart.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/cart/BookCart.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/cart/BookDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/cart/BookDto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/config/WebMvcConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/config/WebMvcConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/controller/BookController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/controller/BookController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/controller/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/controller/LoginController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/controller/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/entities/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/entities/Book.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/entities/Role.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/entities/Role.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/entities/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/entities/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/security/WebSecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/security/WebSecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/service/BookService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/service/BookService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/service/CartService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/service/CartService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/service/CustomUserDetailsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/cytanbookstore/service/CustomUserDetailsService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/admin/book-add.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/admin/book-edit-pannel.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/admin/book-update.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/error.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/add-new-book.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/ads.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/book-details.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/book-form.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/book-table.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/book-update-form.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/bought-books.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/cart-item-info.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/cart-table.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/home-page-header.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/homePage.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/main.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/navbar.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/search-bar.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/sider.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/user-form-fragment.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/fragments/user-mainpage-header.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/layout/adminLayout.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/layout/landingPageLayout.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/layout/userLayout.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/login.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/user/all-books.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/user/bookshelf.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/user/cart-view.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/user/detail-book.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/templates/user/user-form.html" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/CytanBookStoreApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/CytanBookStoreApplication.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/cart/BookCart.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/cart/BookCart.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/cart/BookDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/cart/BookDto.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/config/WebMvcConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/config/WebMvcConfig.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/controller/BookController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/controller/BookController.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/controller/LoginController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/controller/LoginController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/controller/UserController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/controller/UserController.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/entities/Book.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/entities/Book.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/entities/Role.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/entities/Role.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/entities/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/entities/User.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/security/WebSecurityConfig.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/security/WebSecurityConfig.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/service/BookService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/service/BookService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/service/CartService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/service/CartService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/service/CustomUserDetailsService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/example/cytanbookstore/service/CustomUserDetailsService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/admin/book-add.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/admin/book-edit-pannel.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/admin/book-update.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/error.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/add-new-book.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/ads.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/book-details.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/book-form.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/book-table.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/book-update-form.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/bought-books.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/cart-item-info.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/cart-table.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/home-page-header.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/homePage.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/main.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/navbar.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/search-bar.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/sider.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/user-form-fragment.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/fragments/user-mainpage-header.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/layout/adminLayout.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/layout/landingPageLayout.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/layout/userLayout.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/login.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/user/all-books.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/user/bookshelf.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/user/cart-view.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/user/detail-book.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/templates/user/user-form.html" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -143,11 +54,12 @@
     <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/.." />
     <property name="settings.editor.selected.configurable" value="org.jetbrains.plugins.github.ui.GithubSettingsConfigurable" />
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/.." />
       <recent name="$PROJECT_DIR$/src/main/resources/static" />
     </key>
   </component>
@@ -187,8 +99,40 @@
       <workItem from="1656301232363" duration="26563000" />
       <workItem from="1657875327296" duration="1821000" />
       <workItem from="1658330253267" duration="4789000" />
-      <workItem from="1659083916488" duration="598000" />
+      <workItem from="1659083916488" duration="2553000" />
+      <workItem from="1660201945849" duration="1202000" />
+      <workItem from="1661489948170" duration="589000" />
+      <workItem from="1661853529893" duration="830000" />
+      <workItem from="1666264023293" duration="758000" />
+      <workItem from="1669543748877" duration="76000" />
+      <workItem from="1671005103678" duration="643000" />
+      <workItem from="1673250757599" duration="949000" />
+      <workItem from="1674880269584" duration="611000" />
+      <workItem from="1674965441235" duration="1152000" />
+      <workItem from="1675928635873" duration="1472000" />
+      <workItem from="1687673575046" duration="2617000" />
+      <workItem from="1687757384043" duration="7831000" />
+      <workItem from="1688713944977" duration="906000" />
+      <workItem from="1689087123696" duration="8415000" />
+      <workItem from="1725863089672" duration="2026000" />
+      <workItem from="1725885902091" duration="7348000" />
+      <workItem from="1725947284024" duration="1225000" />
+      <workItem from="1730006196580" duration="103000" />
+      <workItem from="1730371277312" duration="1587000" />
+      <workItem from="1730619980061" duration="5701000" />
+      <workItem from="1733273779698" duration="724000" />
+      <workItem from="1742049530741" duration="598000" />
+      <workItem from="1742812895479" duration="49000" />
+      <workItem from="1742813051986" duration="770000" />
     </task>
+    <task id="LOCAL-00001" summary="Back end">
+      <created>1659120525544</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1659120525544</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -204,5 +148,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Back end" />
+    <option name="LAST_COMMIT_MESSAGE" value="Back end" />
   </component>
 </project>
